@@ -59,7 +59,8 @@ export default {
 				{ name: "Semih", url: "https://bysemih.nl/" },
 				{ name: "Svelte", url: "https://inquisitive-dusk-26ab89.netlify.app" },
 				{ name: "Eleventy", url: "https://euphonious-cranachan-a80a4d.netlify.app" },
-				{ name: "Africanair", url: "https://africanair-dev.netlify.app/kumasi/map" },
+				{ name: "Africanair-map", url: "https://africanair-dev.netlify.app/kumasi/map" },
+				{ name: "Africanair-table", url: "https://africanair-dev.netlify.app/kumasi/table" },
 				{ name: "Nuxt", url: "https://cheery-chebakia-549eba.netlify.app/kumasi" }
 			],	
 		},
