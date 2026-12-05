@@ -1,0 +1,332 @@
+{
+  "url": "https://africanair-dev.netlify.app/kumasi/map",
+  "name": "Africanair-map",
+  "group": "example",
+  "groupName": "Example",
+  "timestamp": 1796493510804,
+  "date": "2026-12-05T17:58:30.804Z",
+  "runId": "2026-12-05T17-58-18-260Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 53123,
+  "error": null,
+  "variance": {
+    "min": 67,
+    "max": 87,
+    "spread": 20,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://africanair-dev.netlify.app/kumasi/map",
+    "finalUrl": "https://africanair-dev.netlify.app/kumasi/map",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 81,
+      "accessibility": 93,
+      "best-practices": 96,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 946,
+      "lcp": 946,
+      "si": 2089,
+      "tbt": 806,
+      "tti": 3811,
+      "cls": 0.02,
+      "ttfb": 629,
+      "maxPotentialFid": 541,
+      "serverResponseTime": 283,
+      "networkRtt": 0,
+      "networkServerLatency": 29
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 286.2,
+      "elementRenderDelay": 56
+    },
+    "weight": {
+      "total": 443954,
+      "requests": 31,
+      "mainDocument": 31921,
+      "byType": {
+        "total": {
+          "bytes": 443954,
+          "requests": 29
+        },
+        "script": {
+          "bytes": 319072,
+          "requests": 17
+        },
+        "other": {
+          "bytes": 69514,
+          "requests": 7
+        },
+        "document": {
+          "bytes": 31921,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 13161,
+          "requests": 3
+        },
+        "image": {
+          "bytes": 10286,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 66268,
+          "requests": 6
+        }
+      },
+      "scripts": 17,
+      "stylesheets": 3,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 4324,
+      "mainThreadMs": 0,
+      "top": [
+        {
+          "entity": "openfreemap.org",
+          "bytes": 4324,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 4324
+          },
+          "typedBytes": 4324
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1812.1,
+      "byGroup": {
+        "other": 1148,
+        "scriptEvaluation": 586.6,
+        "styleLayout": 33.1,
+        "parseHTML": 15.6,
+        "garbageCollection": 11.8,
+        "paintCompositeRender": 9.4,
+        "scriptParseCompile": 7.7
+      },
+      "bootupMs": 592.5,
+      "longTasks": 9,
+      "longestTaskMs": 541
+    },
+    "dom": {
+      "elements": 157,
+      "depth": 10,
+      "maxChildren": 22
+    },
+    "waste": {
+      "unusedJsBytes": 156769,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 25,
+      "failingNodes": 6,
+      "failing": [
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 5
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 4
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 4,
+      "baselineLimitedFeatures": 32
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3550.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-05T17:58:52.483Z",
+      "runtimeMs": 7197.7
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1619.7,
+    "elementRenderDelay": 432.5
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "sveltekit",
+      "name": "SvelteKit",
+      "icon": "Svelte",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "sveltekit",
+        "svelte"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01M93NRKJMZAXY6GSSXSHTM4Q1"
+    },
+    "violations": 1,
+    "passes": 217,
+    "incomplete": 0,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "label:nth-child(1)",
+            "snippet": "<label class=\"svelte-jiwrsf\"><input type=\"radio\" name=\"choice\" class=\"svelte-jiwrsf\" value=\"EU\"> EU</label>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "2f01ae6a1f1e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1",
+          "cache-status": "\"Netlify Durable\"; fwd=bypass\n\"Netlify Edge\"; fwd=miss; fwd-status=200",
+          "etag": "W/\"1942uhe\""
+        }
+      },
+      {
+        "hash": "2f01ae6a1f1e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Durable\"; fwd=bypass\n\"Netlify Edge\"; fwd=miss; fwd-status=200",
+          "etag": "W/\"1942uhe\""
+        }
+      },
+      {
+        "hash": "2f01ae6a1f1e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Durable\"; fwd=bypass\n\"Netlify Edge\"; fwd=miss; fwd-status=200",
+          "etag": "W/\"1942uhe\""
+        }
+      },
+      {
+        "hash": "2f01ae6a1f1e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1",
+          "cache-status": "\"Netlify Durable\"; fwd=bypass\n\"Netlify Edge\"; fwd=miss; fwd-status=200",
+          "etag": "W/\"1942uhe\""
+        }
+      },
+      {
+        "hash": "2f01ae6a1f1e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200",
+          "etag": "W/\"1942uhe\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
