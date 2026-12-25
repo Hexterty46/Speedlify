@@ -1,0 +1,391 @@
+{
+  "url": "https://bysemih.nl/",
+  "name": "Semih",
+  "group": "example",
+  "groupName": "Example",
+  "timestamp": 1798167949983,
+  "date": "2026-12-25T03:05:49.983Z",
+  "runId": "2026-12-25T03-05-02-519Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 35091,
+  "error": null,
+  "variance": {
+    "min": 100,
+    "max": 100,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://bysemih.nl/",
+    "finalUrl": "https://bysemih.nl/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 100,
+      "accessibility": 83,
+      "best-practices": 92,
+      "seo": 91,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 774,
+      "lcp": 1210,
+      "si": 774,
+      "tbt": 0,
+      "tti": 1210,
+      "cls": 0,
+      "ttfb": 610,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 9,
+      "networkRtt": 0,
+      "networkServerLatency": 10
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 11,
+      "resourceLoadDelay": 7.8,
+      "resourceLoadDuration": 13.1,
+      "elementRenderDelay": 32.2
+    },
+    "weight": {
+      "total": 89260,
+      "requests": 8,
+      "mainDocument": 1417,
+      "byType": {
+        "total": {
+          "bytes": 83673,
+          "requests": 7
+        },
+        "image": {
+          "bytes": 79128,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 2313,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 1417,
+          "requests": 1
+        },
+        "script": {
+          "bytes": 815,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "other": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 0,
+          "requests": 0
+        }
+      },
+      "scripts": 2,
+      "stylesheets": 2,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 0,
+      "bytes": 0,
+      "mainThreadMs": 0,
+      "top": []
+    },
+    "mainThread": {
+      "total": 118,
+      "byGroup": {
+        "other": 61.7,
+        "styleLayout": 34.1,
+        "scriptEvaluation": 12.4,
+        "parseHTML": 4.7,
+        "paintCompositeRender": 3.2,
+        "scriptParseCompile": 1.9
+      },
+      "bootupMs": 10.5,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 51,
+      "depth": 7,
+      "maxChildren": 7
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 75104.33333333333,
+      "poorlyCachedCount": 5
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 14,
+      "failingNodes": 8,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 6
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "image-aspect-ratio",
+          "title": "Displays images with incorrect aspect ratio",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 8,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 19
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3744,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-25T03:06:02.786Z",
+      "runtimeMs": 5334.6
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 594,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 1017,
+    "elementRenderDelay": 35.6
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "github",
+      "name": "GitHub Pages",
+      "icon": "Github",
+      "source": "x-github-request-id"
+    },
+    "headers": {
+      "server": "GitHub.com",
+      "via": "1.1 varnish",
+      "x-fastly-request-id": "e90135910b943229bfbf91964ee8b1b3b2d13887",
+      "x-github-request-id": "1C82:8505E:7D36:8B22:6B2DDD8F",
+      "x-served-by": "cache-iad-khef600052-IAD"
+    },
+    "violations": 9,
+    "passes": 101,
+    "incomplete": 0,
+    "violationRules": 4,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 6,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".card:nth-child(2) > h3",
+            "snippet": "<h3>Card 2</h3>"
+          },
+          {
+            "selector": ".card:nth-child(3) > h3",
+            "snippet": "<h3>Card 3</h3>"
+          },
+          {
+            "selector": ".card:nth-child(4) > h3",
+            "snippet": "<h3>Card 4</h3>"
+          },
+          {
+            "selector": ".card:nth-child(5) > h3",
+            "snippet": "<h3>Card 5</h3>"
+          },
+          {
+            "selector": ".card:nth-child(6) > h3",
+            "snippet": "<h3>Card 6</h3>"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "main > div > h3",
+            "snippet": "<h3>Recent projects</h3>"
+          }
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#menuOpen",
+            "snippet": "<a class=\"menu-button\" href=\"#menu\" id=\"menuOpen\"> <svg class=\"menu-icon\" width=\"20\" height=\"20\" viewBox=\"0 0 28 26\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"> <path d=\"M0 1.5H28M0 13.2805H28M0 …"
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Scrollable region must have keyboard access",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "div > section",
+            "snippet": "<section>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "8f53c3fa0080",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "etag": "W/\"6b22b399-d3e\"",
+          "last-modified": "Wed, 16 Dec 2026 15:51:53 GMT",
+          "x-cache": "MISS",
+          "x-proxy-cache": "MISS"
+        }
+      },
+      {
+        "hash": "8f53c3fa0080",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "6",
+          "etag": "W/\"6b22b399-d3e\"",
+          "last-modified": "Wed, 16 Dec 2026 15:51:53 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "MISS"
+        }
+      },
+      {
+        "hash": "8f53c3fa0080",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "12",
+          "etag": "W/\"6b22b399-d3e\"",
+          "last-modified": "Wed, 16 Dec 2026 15:51:53 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "MISS"
+        }
+      },
+      {
+        "hash": "8f53c3fa0080",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "17",
+          "etag": "W/\"6b22b399-d3e\"",
+          "last-modified": "Wed, 16 Dec 2026 15:51:53 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "MISS"
+        }
+      },
+      {
+        "hash": "8f53c3fa0080",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "etag": "W/\"6b22b399-d3e\"",
+          "last-modified": "Wed, 16 Dec 2026 15:51:53 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "MISS"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
