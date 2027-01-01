@@ -1,13 +1,13 @@
 {
-  "timestamp": 1798667088993,
+  "timestamp": 1798763618834,
   "height": 500,
   "width": 250,
   "settledAt": 1500,
   "throttlingMethod": "devtools",
   "markers": {
     "ttfb": 1127,
-    "fcp": 1219,
-    "lcp": 1219
+    "fcp": 1211,
+    "lcp": 1211
   },
   "frames": [
     {
